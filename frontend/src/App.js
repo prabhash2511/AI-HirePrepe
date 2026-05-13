@@ -35,7 +35,7 @@ function App() {
 
     const timer = setTimeout(() => setTime(time - 1), 1000);
     return () => clearTimeout(timer);
-  }, [time, started, finished]);
+  }, [time, started, finished, sendMessage]);
 
   // Start Interview
   const startInterview = async () => {
