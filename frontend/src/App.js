@@ -25,18 +25,26 @@ function App() {
     "Product Manager"
   ];
 
-  // ⏱ Timer
+    // ⏱ Timer
   useEffect(() => {
     if (!started || finished) return;
 
     if (time === 0) {
-      sendMessage();
+      if (input.trim() === "") {
+        setInput("(No answer)");
+      }
       return;
     }
 
-    const timer = setTimeout(() => setTime(time - 1), 1000);
+    const timer = setTimeout(() => {
+      setTime((prev) => prev - 1);
+    }, 1000);
+
     return () => clearTimeout(timer);
-  }, [time, started, finished, sendMessage]);
+
+    // eslint-disable-next-line
+  }, [time, started, finished]);
+  
 
   // Start Interview
   const startInterview = async () => {
