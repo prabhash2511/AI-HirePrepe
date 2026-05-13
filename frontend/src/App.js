@@ -41,7 +41,7 @@ function App() {
   const startInterview = async () => {
     if (!role) return alert("Enter a role");
 
-    const res = await axios.post("http://localhost:5000/generate", { role });
+    const res = await axios.post("https://hireprep-ai-backend-vb1s.onrender.com/generate", { role }); //   for offline :-  http://localhost:5000/
 
     setQuestions(res.data.questions);
     setMessages([{ sender: "ai", text: res.data.questions[0] }]);
@@ -58,7 +58,7 @@ function App() {
     setInput("");
     setTyping(true);
 
-    const res = await axios.post("http://localhost:5000/evaluate", {
+    const res = await axios.post("https://hireprep-ai-backend-vb1s.onrender.com/evaluate", {
       answer: userText,
     });
 
