@@ -1,0 +1,15 @@
+# Answer 1
+
+In one of my academic projects, I analyzed sales and customer data using Python and Pandas. I cleaned the dataset, identified sales trends, and created visualizations using Power BI. The insights helped in understanding customer behavior and improving decision-making for marketing strategies.
+
+---
+
+# Answer 2
+
+To stay updated with the latest trends in data analytics, I regularly follow online courses, YouTube tutorials, tech blogs, and platforms like Kaggle and LinkedIn Learning. I also practice projects using tools like Python, SQL, Excel, and Power BI to improve my practical knowledge and problem-solving skills.
+
+---
+
+# Answer 3
+
+During a project presentation, I explained complex data findings to non-technical users by using simple charts and dashboards instead of technical terms. I focused on visual storytelling and highlighted key insights in a simple manner so that everyone could easily understand the results and make informed decisions.
